@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug ymodbus_sample",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "/home/yzw/ymodbus/samples/ymodbus_sample",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "/home/yzw/ymodbus/samples",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "preLaunchTask": "build ymodbus_sample"
+        }
+    ]
+}
