@@ -108,9 +108,9 @@ typedef struct ymodbus_utils_slist_node ymodbus_slist;
 #define YMODBUS_NAME_MAX 8
 /* Mutex: no mutex */
 typedef void* ymodbus_mutex;
-#define ymodbus_mutex_init(mutex, name, flag) (void)(mutex)
-#define ymodbus_mutex_lock(mutex) (void)(mutex)
-#define ymodbus_mutex_trylock(mutex) (void)(mutex)
+#define ymodbus_mutex_init(mutex, name, flag) 0
+#define ymodbus_mutex_lock(mutex) 0
+#define ymodbus_mutex_trylock(mutex) 0
 #define ymodbus_mutex_unlock(mutex) (void)(mutex)
 #define ymodbus_mutex_destroy(mutex) (void)(mutex)
 /* list: minimal slist */
